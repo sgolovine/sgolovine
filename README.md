@@ -12,6 +12,7 @@ My name is Sunny Golovine I'm an AI engineer that likes making cool and useful s
 - **[ReportKit](https://github.com/sgolovine/report-kit)** - HTML framework for helping your agents build beautiful reports.
 - **[Distributor](https://github.com/sgolovine/distributor)** - Keep your agent skills in sync.
 - **[Rowbly](https://github.com/sgolovine/rowbly)** - AI software factory manager.
+- **[XCats](https://cats.sunny.gg)** - A little trading card game based off cats.
 
 ### External Links
 
